@@ -1,0 +1,42 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.Python
+.venv/
+venv/
+env/
+
+# Generated pipeline output
+stroke_images/
+output_kanji_pages/
+output_vocab_pages/
+output_front_covers/
+volume_pages/
+output_volumes/
+output_pdfs/
+output_minis/
+output_mini_pdfs/
+map_diagnose/
+frame_map.json
+*.BACKUP.odg
+*.odg.tmp
+
+# OS / editor
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*~
+
+# Large data (download separately — see README)
+kanji/
+kanjidic2.xml
+kanjidic2.xml.gz
+JMdict_e
+JMdict_e.gz
+JMdict.xml
+JMdict.gz
+NotoSansCJKjp-Bold.otf
+*.otf
+*.ttc

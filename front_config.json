@@ -1,0 +1,24 @@
+{
+  "_comment": "Front cover generator – volume number + 24 kanji",
+  "paths": {
+    "template": "fronttemplate.png",
+    "output_dir": "output_front_covers",
+    "font": "NotoSansCJKjp-Bold.otf",
+    "kanjidic": "kanjidic2.xml"
+  },
+  "volume_number": {
+    "x": 620,
+    "y": 120,
+    "font_size": 94,
+    "anchor": "mm"
+  },
+  "kanji_area": {
+    "x1": 157,
+    "y1": 835,
+    "x2": 712,
+    "y2": 1125,
+    "font_size": 42,
+    "cols": 6,
+    "rows": 4
+  }
+}

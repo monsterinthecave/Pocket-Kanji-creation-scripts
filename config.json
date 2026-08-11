@@ -1,0 +1,59 @@
+{
+  "_comment": "Kanji Zine Generator - Configuration (updated July 2026)",
+  "paths": {
+    "template": "example.png",
+    "output_dir": "output_kanji_pages",
+    "kanji_svg_folder": "kanji",
+    "stroke_images_folder": "stroke_images",
+    "font": "NotoSansCJKjp-Bold.otf"
+  },
+  "font_sizes": {
+    "kanji": 185,
+    "onyomi": 32,
+    "kunyomi": 32,
+    "english": 24,
+    "jouyou": 34,
+    "radical": 72
+  },
+  "sections": {
+    "kanji": {
+      "x": 70,
+      "y": 0
+    },
+    "onyomi": {
+      "x": 388,
+      "y": 50
+    },
+    "kunyomi": {
+      "x": 388,
+      "y": 122
+    },
+    "english": {
+      "x": 388,
+      "y": 205
+    },
+    "jouyou": {
+      "x": 620,
+      "y": 990
+    },
+    "radical": {
+      "x": 640,
+      "y": 1055
+    }
+  },
+  "stroke_area": {
+    "x1": 40,
+    "y1": 288,
+    "x2": 672,
+    "y2": 608,
+    "enabled": true
+  },
+  "text_rules": {
+    "onyomi_max_readings": 3,
+    "kunyomi_max_readings": 2,
+    "kunyomi_two_lines": false,
+    "kunyomi_line_gap": 28,
+    "english_max_defs": 2,
+    "english_max_chars": 30
+  }
+}

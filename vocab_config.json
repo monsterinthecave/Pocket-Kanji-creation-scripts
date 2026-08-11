@@ -1,0 +1,26 @@
+{
+  "_comment": "Vocabulary pages – minimal layout",
+  "paths": {
+    "template": "readingpage.png",
+    "output_dir": "output_vocab_pages",
+    "font": "NotoSansCJKjp-Regular.otf",
+    "kanjidic": "kanjidic2.xml",
+    "jmdict": "JMdict_e"
+  },
+  "layout": {
+    "font_size": 36,
+    "start_x": 42,
+    "start_y": 34,
+    "max_width": 680
+  },
+  "selection": {
+    "examples_per_kanji": 3,
+    "max_english_chars": 34,
+    "max_compound_len": 4,
+    "min_english_len": 4
+  },
+  "text": {
+    "separator": " • ",
+    "leading_dot": true
+  }
+}

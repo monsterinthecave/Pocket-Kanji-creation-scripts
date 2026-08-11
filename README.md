@@ -1,6 +1,6 @@
 # Pocket Kanji — creation scripts
 
-Python pipeline that builds **printable 32-page US Letter zines** for all **2136 Jōyō kanji** (89 volumes × 24 kanji each): study pages, vocabulary pages, covers, LibreOffice Draw imposition, PDFs, and optional minis.
+Python pipeline that builds **printable 32-page US Letter zines** for all **2136 Jōyō kanji** (89 volumes × 24 kanji each): study pages, vocabulary pages, covers, LibreOffice Draw imposition, PDFs, and optional minis. Sorry for the slop readme.md. I really did not feel like creating one. 
 
 > **This repo is the scripts + configs.**  
 > Dictionary files, KanjiVG SVGs, and the font are **downloaded separately** (links below).
@@ -30,7 +30,6 @@ Python pipeline that builds **printable 32-page US Letter zines** for all **2136
 | [Python 3.10+](https://www.python.org/downloads/) | All scripts |
 | [LibreOffice](https://www.libreoffice.org/download/download-libreoffice/) | Step 7+ (ODG → PDF) |
 | Pip packages in `requirements.txt` | Drawing & ODG/PDF helpers |
-| Data files in §2 | Generation |
 
 ---
 
